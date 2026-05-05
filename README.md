@@ -36,7 +36,8 @@ Apasionado del desarrollo **Frontend** | Buscando mi primera oportunidad remota 
 
 ## 📬 Encuéntrame en
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/[TU-LINK-AQUI](https://www.linkedin.com/in/alan-sanchez-534997337?utm_source=share_via&utm_content=profile&utm_medium=member_ios))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/(https://www.linkedin.com/in/alan-sanchez-534997337)
+utm_source=share_via&utm_content=profile&utm_medium=member_ios))
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:As2482112@gmail.com)
 
 ---
